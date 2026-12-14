@@ -9,8 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  build:
-
+  compile:
     runs-on: ubuntu-latest
 
     steps:
